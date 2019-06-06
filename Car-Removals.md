@@ -1,0 +1,3 @@
+With Zoom Car Removal you can get the top cash for your damaged old car. Don’t just let it sit and occupy a whole lot of space in your yard. Even if it got no wheels, we like the way it is. We serve the areas in Sydney and you are just a call away to get the best services in **[car removals](https://zoomcarremoval.com.au/)** around. Get the quote today – It’s easy, fast and free
+
+![car removal](https://zoomcarremoval.com.au/wp-content/uploads/2015/03/free-car-removals.jpg)
